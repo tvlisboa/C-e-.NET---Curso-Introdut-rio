@@ -1,0 +1,11 @@
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\bin\Debug\net8.0\ProductionClientHub.Exceptions.deps.json
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\bin\Debug\net8.0\ProductionClientHub.Exceptions.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\bin\Debug\net8.0\ProductionClientHub.Exceptions.pdb
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.AssemblyInfoInputs.cache
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.AssemblyInfo.cs
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.csproj.CoreCompileInputs.cache
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\refint\ProductionClientHub.Exceptions.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ProductionClientHub.Exceptions.pdb
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductionClientHub.Exceptions\obj\Debug\net8.0\ref\ProductionClientHub.Exceptions.dll

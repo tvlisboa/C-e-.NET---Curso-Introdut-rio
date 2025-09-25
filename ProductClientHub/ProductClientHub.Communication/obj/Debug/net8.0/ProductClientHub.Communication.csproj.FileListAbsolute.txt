@@ -1,0 +1,11 @@
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\bin\Debug\net8.0\ProductClientHub.Communication.deps.json
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\bin\Debug\net8.0\ProductClientHub.Communication.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\bin\Debug\net8.0\ProductClientHub.Communication.pdb
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.GeneratedMSBuildEditorConfig.editorconfig
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.AssemblyInfoInputs.cache
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.AssemblyInfo.cs
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.csproj.CoreCompileInputs.cache
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\refint\ProductClientHub.Communication.dll
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ProductClientHub.Communication.pdb
+F:\Serratec\RocketSeat\Introducao a C#\ProductClientHub\ProductClientHub.Communication\obj\Debug\net8.0\ref\ProductClientHub.Communication.dll
